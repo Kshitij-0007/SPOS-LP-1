@@ -1,0 +1,2 @@
+INCR 1
+MULTI 4

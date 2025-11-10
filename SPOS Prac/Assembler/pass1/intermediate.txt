@@ -1,0 +1,9 @@
+100 : movr ax 05
+101 : mover bx 10
+102 : add ax bx
+103 : movem a ='5'
+102 : ='5'
+103 : movem b ='7'
+106 : dc b 10
+107 : ='7'
+108 : END
